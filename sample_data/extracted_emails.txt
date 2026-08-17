@@ -1,0 +1,4 @@
+alice.smith@example.com
+support@company.org
+sales.department@business.co.in
+admin_office@domain.net

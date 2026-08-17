@@ -1,0 +1,13 @@
+
+        Hello Team,
+
+        Please find the contact details below:
+        - Primary Contact: alice.smith@example.com
+        - Technical Support: support@company.org
+        - Sales Inquiry: sales.department@business.co.in
+        - Duplicate Entry: alice.smith@example.com
+        - Invalid Format: user@domain@com or info#test.com
+
+        Regards,
+        Admin (admin_office@domain.net)
+        
